@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shun8788.github.io/yo-watari/sitemap.xml
